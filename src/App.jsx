@@ -59,8 +59,8 @@ function App() {
               onChange={ (e) => handleQrCode(e)}
             />
 
-            <button className='button' disabled={!qrcodeLink} role='button' href={qrcodeLink} download={`qrcode-png`}>
-              Baixar
+            <button className='button' disabled={!qrcodeLink} role='button'>
+             <a href={qrcodeLink} download={`qrcode-png`}>Baixar</a> 
             </button>
 
           </div>
